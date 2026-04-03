@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #fff4e5;
+  --color-brand-100: #ffe6c2;
+  --color-brand-500: #ff6b00; /* Aperol/Spritz Orange */
+  --color-brand-600: #e65c00;
+  --color-brand-900: #7a3100;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #f8fafc; /* slate-50 */
+  color: #0f172a; /* slate-900 */
+}
